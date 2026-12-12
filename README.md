@@ -78,8 +78,6 @@ Awarded for an invention focused on human–computer interaction and accessibili
 
 <br clear="all" />
 
-<br />
-
 ## Academic Background
 
 <br />
