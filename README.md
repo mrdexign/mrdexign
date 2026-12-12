@@ -14,7 +14,7 @@
 
 I've been programming for over 12 years, with 5+ years of professional experience building business-critical software and maintaining multiple enterprise software platforms worldwide.
 
-I specialize in the TypeScript ecosystem, building products from the database and backend architecture to the user interface and production infrastructure. My background includes technical leadership, mentoring engineers, and turning complex business requirements into practical, maintainable software.
+I specialize in the TypeScript ecosystem, building products from the database and backend architecture to the user interface and production infrastructure. My background includes technical leadership, mentoring engineers, and turning complex business requirements into practical, maintainable software. Five years freelancing as a designer before university is why the interface gets as much attention as the architecture.
 
 ## What I build
 
