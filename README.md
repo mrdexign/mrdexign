@@ -27,7 +27,7 @@ I believe the best solution isn't necessarily the most sophisticated one. It's t
 
 | Area                    | Technologies                                                             |
 |:----------------------- |:------------------------------------------------------------------------ |
-| Languages               | TypeScript, JavaScript                                                   |
+| Languages               | TypeScript, JavaScript, Python                                           |
 | Frontend & mobile       | Next.js, React, React Native                                             |
 | Backend                 | Node.js, Bun, Hono, Parse Server                                         |
 | Data                    | PostgreSQL, MongoDB, Redis, Prisma                                       |
