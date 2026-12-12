@@ -56,7 +56,7 @@ I take ownership of the entire software delivery lifecycle, from local developme
 
 ## Academic Background
 
-<p align="right">
+<p align="center">
   <a href="https://khu.ac.ir/en"><img src="assets/kharazmi-university-logo.png" alt="Kharazmi University" width="90" /></a><br />
   <strong>Kharazmi University</strong>
 </p>
