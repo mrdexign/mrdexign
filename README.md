@@ -98,7 +98,7 @@ International Federation of Inventors' Associations (IFIA) — INV Title.
 ---
 
 <p align="center">
-  <strong>Build thoughtfully. Keep things simple. Make software that matters.</strong>
+  <strong>Make software that matters.</strong>
 </p>
 
 <p align="center">
