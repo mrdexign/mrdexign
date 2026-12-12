@@ -6,7 +6,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/amirhossein-kheyrollahzadeh/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="https://occupress.com"><img alt="OccuPress" src="https://img.shields.io/badge/OccuPress-Explore-18181B?style=flat-square"></a>
 </p>
 
 ## About me
@@ -72,7 +71,7 @@ International Federation of Inventors' Associations (IFIA) — INV Title.
 
 **Certificate number:** `IR2025JUL2474AXK`
 
-[IFIA website](https://ifia.com/) · [Verify certificate](https://app.ifia.com/)
+[IFIA website](https://ifia.com/) · [Verify certificate](https://ifia.com/ir2025jul2474axk)
 
 ---
 
