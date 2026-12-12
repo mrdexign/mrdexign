@@ -56,15 +56,19 @@ I take ownership of the entire software delivery lifecycle, from local developme
 
 ## Academic Background
 
-<p>
+<p align="center">
   <a href="https://khu.ac.ir/en"><img src="assets/kharazmi-university-logo.png" alt="Kharazmi University" width="70" /></a><br />
   <strong>Kharazmi University</strong>
 </p>
+
+<div align="center">
 
 | Degree            | Field of study                                 | GPA     |
 |:------------------|:-----------------------------------------------|:--------|
 | Bachelor's Degree | Computer Science                               | 18 / 20 |
 | Master's Degree   | Software Engineering — Artificial Intelligence | 18 / 20 |
+
+</div>
 
 ## Awards & Recognition
 
