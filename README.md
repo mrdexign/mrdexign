@@ -9,9 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/use-state-pro"><img alt="use-state-pro on npm" src="https://img.shields.io/npm/v/use-state-pro?style=flat-square&logo=npm&logoColor=white&label=use-state-pro&color=CB3837"></a>
-  <a href="https://github.com/mrdexign/promptly/actions/workflows/release.yml"><img alt="promptly release workflow" src="https://img.shields.io/github/actions/workflow/status/mrdexign/promptly/release.yml?style=flat-square&label=promptly%20release"></a>
-  <a href="https://github.com/mrdexign/use-state-pro"><img alt="stars on use-state-pro" src="https://img.shields.io/github/stars/mrdexign/use-state-pro?style=flat-square&color=yellow"></a>
+  <a href="https://ifia.com/ir2025jul2474axk"><img alt="IFIA Certified Inventor" src="https://img.shields.io/badge/IFIA-Certified_Inventor-1F6FEB?style=flat-square"></a>
+  <a href="https://ifia.com/ican/"><img alt="iCAN 2025 Gold Medal" src="https://img.shields.io/badge/iCAN_2025-Gold_Medal-D4AF37?style=flat-square"></a>
 </p>
 
 ## About me
@@ -69,21 +68,6 @@ I take ownership of the entire software delivery lifecycle, from local developme
 
 ## Awards & Recognition
 
-<p align="center">
-  <a href="https://ifia.com/ican/"><img alt="iCAN 2025 Gold Medal" src="https://img.shields.io/badge/iCAN_2025-Gold_Medal-D4AF37?style=flat-square"></a>
-  <a href="https://ifia.com/ir2025jul2474axk"><img alt="IFIA Certified Inventor" src="https://img.shields.io/badge/IFIA-Certified_Inventor-1F6FEB?style=flat-square"></a>
-</p>
-
-### 🏆 iCAN 2025 — Gold Medal
-
-<img src="assets/ican-gold-medal-certificate.jpg" alt="iCAN 2025 gold medal certificate" width="190" align="right" />
-
-Awarded for an invention focused on human–computer interaction and accessibility, at the 10th International Invention Innovation Competition in Canada.
-
-[About iCAN](https://ifia.com/ican/) · [Award organizer — TISIAS](https://www.tisias.org/)
-
-<br clear="all" />
-
 ### 🏅 IFIA Certified Inventor
 
 <img src="assets/ifia-certificate.jpg" alt="IFIA Certified Inventor certificate" width="190" align="right" />
@@ -93,6 +77,16 @@ International Federation of Inventors' Associations (IFIA) — INV Title.
 **Certificate number:** `IR2025JUL2474AXK`
 
 [IFIA website](https://ifia.com/) · [Verify certificate](https://ifia.com/ir2025jul2474axk)
+
+<br clear="all" />
+
+### 🏆 iCAN 2025 — Gold Medal
+
+<img src="assets/ican-gold-medal-certificate.jpg" alt="iCAN 2025 gold medal certificate" width="190" align="right" />
+
+Awarded for an invention focused on human–computer interaction and accessibility, at the 10th International Invention Innovation Competition in Canada.
+
+[About iCAN](https://ifia.com/ican/) · [Award organizer — TISIAS](https://www.tisias.org/)
 
 <br clear="all" />
 
