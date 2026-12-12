@@ -38,21 +38,21 @@ I specialize in the TypeScript ecosystem, building products from the database an
 
 I build the whole product: the interface people use, the API behind it, and the data model that keeps both honest.
 
-- **Architecture:** Business rules live in one place, so the web app, the mobile app, and background jobs all enforce the same behavior.
-- **Frontend:** Next.js and React interfaces built for real workflows, server-first where it helps, with state kept as local as it can be.
-- **Backend & APIs:** Node.js and Bun services with explicit contracts, validation at every trust boundary, and errors handled where they occur.
-- **Data:** PostgreSQL and MongoDB schemas shaped by business rules, accessed through Prisma, with Redis where caching earns its place.
-- **Mobile:** React Native apps that reuse the API and business logic of the web product instead of a second implementation.
+- **Architecture:** Business rules in one place — web, mobile, and jobs share them.
+- **Frontend:** Next.js and React, server-first, with state kept as local as possible.
+- **Backend & APIs:** Node.js and Bun with explicit contracts and validation at the edges.
+- **Data:** PostgreSQL and MongoDB via Prisma, Redis only where it pays off.
+- **Mobile:** React Native reusing the web app's API and business logic.
 
 ## DevOps & Infrastructure
 
 I take ownership of the entire software delivery lifecycle, from local development to production deployment and ongoing operations.
 
-- **CI/CD:** Automated build and deployment workflows with GitHub Actions.
-- **Containerization & hosting:** Docker-based deployments and self-hosted application infrastructure with Coolify.
-- **Networking & delivery:** Reverse proxies, domain routing, TLS, CDN configuration, and edge services using Traefik and Cloudflare.
-- **Data & storage:** Production database infrastructure, Redis caching, and S3-compatible object storage with Backblaze B2.
-- **System architecture:** Designing maintainable services and deployment environments with reliability, performance, and operational simplicity in mind.
+- **CI/CD:** Builds and deployments automated with GitHub Actions.
+- **Containerization & hosting:** Docker deployments and self-hosted apps on Coolify.
+- **Networking & delivery:** Traefik proxies, routing, TLS, and Cloudflare edge services.
+- **Data & storage:** Production databases, Redis caching, and S3 storage on Backblaze B2.
+- **System architecture:** Maintainable services and environments built to stay reliable.
 
 ## Academic Background
 
