@@ -70,7 +70,7 @@ International Federation of Inventors' Associations (IFIA) — INV Title.
 
 ### 🏆 iCAN 2025 — Gold Medal
 
-<a href="https://ifia.com/ican/"><img src="assets/ican-gold-medal-certificate.jpg" alt="iCAN 2025 gold medal certificate" width="190" align="right" /></a>
+<a href="https://github.com/mrdexign/mrdexign/blob/main/assets/ican-gold-medal-certificate.jpg"><img src="assets/ican-gold-medal-certificate.jpg" alt="iCAN 2025 gold medal certificate" width="190" align="right" /></a>
 
 Awarded for an invention focused on human–computer interaction and accessibility, at the 10th International Invention Innovation Competition in Canada.
 
