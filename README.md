@@ -8,6 +8,12 @@
   <a href="https://www.linkedin.com/in/amirhossein-kheyrollahzadeh/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
 </p>
 
+<p align="center">
+  <a href="https://www.npmjs.com/package/use-state-pro"><img alt="use-state-pro on npm" src="https://img.shields.io/npm/v/use-state-pro?style=flat-square&logo=npm&logoColor=white&label=use-state-pro&color=CB3837"></a>
+  <a href="https://github.com/mrdexign/promptly/actions/workflows/release.yml"><img alt="release workflow" src="https://github.com/mrdexign/promptly/actions/workflows/release.yml/badge.svg"></a>
+  <a href="https://github.com/mrdexign/use-state-pro"><img alt="stars on use-state-pro" src="https://img.shields.io/github/stars/mrdexign/use-state-pro?style=flat-square&color=yellow"></a>
+</p>
+
 ## About me
 
 I've been programming for over 12 years, with 5+ years of professional experience building business-critical software and working with international teams.
@@ -62,6 +68,11 @@ I take ownership of the entire software delivery lifecycle, from local developme
 | Master's Degree   | Software Engineering — Artificial Intelligence specialization |
 
 ## Awards & Recognition
+
+<p align="center">
+  <a href="https://ifia.com/ican/"><img alt="iCAN 2025 Gold Medal" src="https://img.shields.io/badge/iCAN_2025-Gold_Medal-D4AF37?style=flat-square"></a>
+  <a href="https://ifia.com/ir2025jul2474axk"><img alt="IFIA Certified Inventor" src="https://img.shields.io/badge/IFIA-Certified_Inventor-1F6FEB?style=flat-square"></a>
+</p>
 
 ### 🏆 iCAN 2025 — Gold Medal
 
