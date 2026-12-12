@@ -23,7 +23,7 @@ I believe the best solution isn't necessarily the most sophisticated one. It's t
 - **Developer tools:** reusable libraries and utilities that simplify everyday engineering workflows.
 - **AI-powered products:** practical applications of AI, with an emphasis on useful experiences and trustworthy information.
 
-## My toolkit
+## Tech stack
 
 | Area                    | Technologies                                                             |
 |:----------------------- |:------------------------------------------------------------------------ |
