@@ -16,8 +16,6 @@ I've been programming for over 12 years, with 5+ years of professional experienc
 
 I specialize in the TypeScript ecosystem, building products from the database and backend architecture to the user interface and production infrastructure. My background includes technical leadership, mentoring engineers, and turning complex business requirements into practical, maintainable software.
 
-I believe the best solution isn't necessarily the most sophisticated one. It's the one that solves the right problem, fits the business needs, and remains easy to evolve.
-
 ## What I build
 
 - **Business platforms:** ERP systems, B2B ordering, invoicing, payment workflows, reporting, and operational automation.
