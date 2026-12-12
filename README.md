@@ -56,8 +56,6 @@ I take ownership of the entire software delivery lifecycle, from local developme
 
 ## Awards & Recognition
 
-<br />
-
 ### 🏅 IFIA Certified Inventor
 
 <img src="assets/ifia-certificate.jpg" alt="IFIA Certified Inventor certificate" width="190" align="right" />
