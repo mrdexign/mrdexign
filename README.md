@@ -61,10 +61,10 @@ I take ownership of the entire software delivery lifecycle, from local developme
   <strong>Kharazmi University</strong>
 </p>
 
-| Degree            | Field of study                                                |
-|:----------------- |:------------------------------------------------------------- |
-| Bachelor's Degree | Computer Science                                              |
-| Master's Degree   | Software Engineering — Artificial Intelligence |
+| Degree            | Field of study                                 | GPA     |
+|:------------------|:-----------------------------------------------|:--------|
+| Bachelor's Degree | Computer Science                               | 18 / 20 |
+| Master's Degree   | Software Engineering — Artificial Intelligence | 18 / 20 |
 
 ## Awards & Recognition
 
