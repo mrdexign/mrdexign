@@ -64,7 +64,7 @@ I take ownership of the entire software delivery lifecycle, from local developme
 | Degree            | Field of study                                                |
 |:----------------- |:------------------------------------------------------------- |
 | Bachelor's Degree | Computer Science                                              |
-| Master's Degree   | Software Engineering — Artificial Intelligence specialization |
+| Master's Degree   | Software Engineering — Artificial Intelligence |
 
 ## Awards & Recognition
 
