@@ -76,7 +76,7 @@ I take ownership of the entire software delivery lifecycle, from local developme
 
 ### 🏆 iCAN 2025 — Gold Medal
 
-Awarded for **EyeMouse**, an invention focused on human–computer interaction and accessibility, at the 10th International Invention Innovation Competition in Canada.
+Awarded for an invention focused on human–computer interaction and accessibility, at the 10th International Invention Innovation Competition in Canada.
 
 [About iCAN](https://ifia.com/ican/) · [Award organizer — TISIAS](https://www.tisias.org/)
 
