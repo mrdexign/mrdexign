@@ -54,26 +54,6 @@ I take ownership of the entire software delivery lifecycle, from local developme
 - **Data & storage:** Production databases, Redis caching, and S3 storage on Backblaze B2.
 - **System architecture:** Maintainable services and environments built to stay reliable.
 
-## Academic Background
-
-<br />
-
-<p align="center">
-  <a href="https://khu.ac.ir/en"><img src="assets/kharazmi-university-logo.png" alt="Kharazmi University" width="70" /></a><br />
-  <strong>Kharazmi University</strong>
-</p>
-
-<div align="center">
-
-| Degree            | Field of study                                 | GPA <sub>(on the Iranian 20-point scale)</sub> |
-|:------------------|:-----------------------------------------------|:----------------------------------------------|
-| Bachelor's Degree | Computer Science                               | 18 / 20                                       |
-| Master's Degree   | Software Engineering — Artificial Intelligence | 18 / 20                                       |
-
-</div>
-
-<br />
-
 ## Awards & Recognition
 
 ### 🏅 IFIA Certified Inventor
@@ -97,6 +77,26 @@ Awarded for an invention focused on human–computer interaction and accessibili
 [About iCAN](https://ifia.com/ican/) · [Award organizer — TISIAS](https://www.tisias.org/)
 
 <br clear="all" />
+
+## Academic Background
+
+<br />
+
+<p align="center">
+  <a href="https://khu.ac.ir/en"><img src="assets/kharazmi-university-logo.png" alt="Kharazmi University" width="70" /></a><br />
+  <strong>Kharazmi University</strong>
+</p>
+
+<div align="center">
+
+| Degree            | Field of study                                 | GPA <sub>(on the Iranian 20-point scale)</sub> |
+|:------------------|:-----------------------------------------------|:----------------------------------------------|
+| Bachelor's Degree | Computer Science                               | 18 / 20                                       |
+| Master's Degree   | Software Engineering — Artificial Intelligence | 18 / 20                                       |
+
+</div>
+
+<br />
 
 ---
 
