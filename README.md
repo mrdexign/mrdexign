@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://www.npmjs.com/package/use-state-pro"><img alt="use-state-pro on npm" src="https://img.shields.io/npm/v/use-state-pro?style=flat-square&logo=npm&logoColor=white&label=use-state-pro&color=CB3837"></a>
-  <a href="https://github.com/mrdexign/promptly/actions/workflows/release.yml"><img alt="release workflow" src="https://github.com/mrdexign/promptly/actions/workflows/release.yml/badge.svg"></a>
+  <a href="https://github.com/mrdexign/promptly/actions/workflows/release.yml"><img alt="promptly release workflow" src="https://img.shields.io/github/actions/workflow/status/mrdexign/promptly/release.yml?style=flat-square&label=promptly%20release"></a>
   <a href="https://github.com/mrdexign/use-state-pro"><img alt="stars on use-state-pro" src="https://img.shields.io/github/stars/mrdexign/use-state-pro?style=flat-square&color=yellow"></a>
 </p>
 
