@@ -56,6 +56,8 @@ I take ownership of the entire software delivery lifecycle, from local developme
 
 ## Academic Background
 
+<a href="https://khu.ac.ir/en"><img src="assets/kharazmi-university-logo.png" alt="Kharazmi University" width="110" align="right" /></a>
+
 | Degree            | Field of study                                                |
 |:----------------- |:------------------------------------------------------------- |
 | Bachelor's Degree | Computer Science                                              |
