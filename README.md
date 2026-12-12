@@ -6,9 +6,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/amirhossein-kheyrollahzadeh/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-</p>
-
-<p align="center">
   <a href="https://ifia.com/ir2025jul2474axk"><img alt="IFIA Certified Inventor" src="https://img.shields.io/badge/IFIA-Certified_Inventor-1F6FEB?style=flat-square"></a>
   <a href="https://ifia.com/ican/"><img alt="iCAN 2025 Gold Medal" src="https://img.shields.io/badge/iCAN_2025-Gold_Medal-D4AF37?style=flat-square"></a>
 </p>
