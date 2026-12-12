@@ -58,7 +58,7 @@ I take ownership of the entire software delivery lifecycle, from local developme
 
 ### 🏅 IFIA Certified Inventor
 
-<img src="assets/ifia-certificate.jpg" alt="IFIA Certified Inventor certificate" width="190" align="right" />
+<a href="https://ifia.com/ir2025jul2474axk"><img src="assets/ifia-certificate.jpg" alt="IFIA Certified Inventor certificate" width="190" align="right" /></a>
 
 International Federation of Inventors' Associations (IFIA) — INV Title.
 
@@ -70,7 +70,7 @@ International Federation of Inventors' Associations (IFIA) — INV Title.
 
 ### 🏆 iCAN 2025 — Gold Medal
 
-<img src="assets/ican-gold-medal-certificate.jpg" alt="iCAN 2025 gold medal certificate" width="190" align="right" />
+<a href="https://ifia.com/ican/"><img src="assets/ican-gold-medal-certificate.jpg" alt="iCAN 2025 gold medal certificate" width="190" align="right" /></a>
 
 Awarded for an invention focused on human–computer interaction and accessibility, at the 10th International Invention Innovation Competition in Canada.
 
