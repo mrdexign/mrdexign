@@ -34,6 +34,16 @@ I believe the best solution isn't necessarily the most sophisticated one. It's t
 | AI                      | LLMs, RAG, embeddings, vector DBs, ML, NLP, computer vision              |
 | DevOps & infrastructure | Docker, microservices, GitHub Actions, Traefik, Cloudflare, Backblaze B2 |
 
+## Full-Stack Development
+
+I build the whole product: the interface people use, the API behind it, and the data model that keeps both honest.
+
+- **Architecture:** Business rules live in one place, so the web app, the mobile app, and background jobs all enforce the same behavior.
+- **Frontend:** Next.js and React interfaces built for real workflows, server-first where it helps, with state kept as local as it can be.
+- **Backend & APIs:** Node.js and Bun services with explicit contracts, validation at every trust boundary, and errors handled where they occur.
+- **Data:** PostgreSQL and MongoDB schemas shaped by business rules, accessed through Prisma, with Redis where caching earns its place.
+- **Mobile:** React Native apps that reuse the API and business logic of the web product instead of a second implementation.
+
 ## DevOps & Infrastructure
 
 I take ownership of the entire software delivery lifecycle, from local development to production deployment and ongoing operations.
