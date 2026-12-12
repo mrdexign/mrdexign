@@ -56,6 +56,8 @@ I take ownership of the entire software delivery lifecycle, from local developme
 
 ## Awards & Recognition
 
+<br />
+
 ### 🏅 IFIA Certified Inventor
 
 <img src="assets/ifia-certificate.jpg" alt="IFIA Certified Inventor certificate" width="190" align="right" />
@@ -77,6 +79,8 @@ Awarded for an invention focused on human–computer interaction and accessibili
 [About iCAN](https://ifia.com/ican/) · [Award organizer — TISIAS](https://www.tisias.org/)
 
 <br clear="all" />
+
+<br />
 
 ## Academic Background
 
