@@ -63,10 +63,10 @@ I take ownership of the entire software delivery lifecycle, from local developme
 
 <div align="center">
 
-| Degree            | Field of study                                 | GPA     |
-|:------------------|:-----------------------------------------------|:--------|
-| Bachelor's Degree | Computer Science                               | 18 / 20 |
-| Master's Degree   | Software Engineering — Artificial Intelligence | 18 / 20 |
+| Degree            | Field of study                                 | GPA <sub>(on the Iranian 20-point scale)</sub> |
+|:------------------|:-----------------------------------------------|:----------------------------------------------|
+| Bachelor's Degree | Computer Science                               | 18 / 20                                       |
+| Master's Degree   | Software Engineering — Artificial Intelligence | 18 / 20                                       |
 
 </div>
 
