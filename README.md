@@ -93,10 +93,10 @@ Awarded for an invention focused on human–computer interaction and accessibili
 
 <div align="center">
 
-| Degree            | Field of study                                 | GPA <sub>(out of 20)</sub> |
-|:------------------|:-----------------------------------------------|:---------------------------|
-| Bachelor's Degree | Computer Science                               | 18 / 20                    |
-| Master's Degree   | Software Engineering — Artificial Intelligence | 18 / 20                    |
+| Degree            | Field of study                                 | Duration    | GPA (out of 20) |
+|:------------------|:-----------------------------------------------|:------------|:----------------|
+| Bachelor's Degree | Computer Science                               | 2019 – 2022 | 18 / 20         |
+| Master's Degree   | Software Engineering — Artificial Intelligence | 2023 – 2026 | 18 / 20         |
 
 </div>
 
