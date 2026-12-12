@@ -76,21 +76,25 @@ I take ownership of the entire software delivery lifecycle, from local developme
 
 ### 🏆 iCAN 2025 — Gold Medal
 
+<img src="assets/ican-gold-medal-certificate.jpg" alt="iCAN 2025 gold medal certificate" width="190" align="right" />
+
 Awarded for an invention focused on human–computer interaction and accessibility, at the 10th International Invention Innovation Competition in Canada.
 
 [About iCAN](https://ifia.com/ican/) · [Award organizer — TISIAS](https://www.tisias.org/)
 
-<p align="center">
-  <img src="assets/ican-gold-medal-certificate.jpg" alt="iCAN 2025 gold medal certificate" width="440" />
-</p>
+<br clear="all" />
 
 ### 🏅 IFIA Certified Inventor
+
+<img src="assets/ifia-certificate.jpg" alt="IFIA Certified Inventor certificate" width="190" align="right" />
 
 International Federation of Inventors' Associations (IFIA) — INV Title.
 
 **Certificate number:** `IR2025JUL2474AXK`
 
 [IFIA website](https://ifia.com/) · [Verify certificate](https://ifia.com/ir2025jul2474axk)
+
+<br clear="all" />
 
 ---
 
@@ -100,8 +104,4 @@ International Federation of Inventors' Associations (IFIA) — INV Title.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/amirhossein-kheyrollahzadeh/">Let's connect on LinkedIn</a>
-</p>
-
-<p align="center">
-  <img src="assets/ifia-certificate.jpg" alt="IFIA Certified Inventor certificate" width="480" />
 </p>
