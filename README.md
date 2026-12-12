@@ -80,12 +80,9 @@ Awarded for **EyeMouse**, an invention focused on human–computer interaction a
 
 [About iCAN](https://ifia.com/ican/) · [Award organizer — TISIAS](https://www.tisias.org/)
 
-<!-- Add your original medal photo and award certificate to assets/ and uncomment this block:
 <p align="center">
-  <img src="assets/ican-gold-medal.jpg" alt="My iCAN 2025 gold medal" width="240" />
-  <img src="assets/ican-gold-medal-certificate.jpg" alt="My iCAN 2025 gold medal certificate" width="440" />
+  <img src="assets/ican-gold-medal-certificate.jpg" alt="iCAN 2025 gold medal certificate" width="440" />
 </p>
--->
 
 ### 🏅 IFIA Certified Inventor
 
@@ -105,8 +102,6 @@ International Federation of Inventors' Associations (IFIA) — INV Title.
   <a href="https://www.linkedin.com/in/amirhossein-kheyrollahzadeh/">Let's connect on LinkedIn</a>
 </p>
 
-<!-- Add your original IFIA certificate to assets/ and uncomment this block:
 <p align="center">
-  <img src="assets/ifia-certificate.jpg" alt="My IFIA Certified Inventor certificate" width="480" />
+  <img src="assets/ifia-certificate.jpg" alt="IFIA Certified Inventor certificate" width="480" />
 </p>
--->
